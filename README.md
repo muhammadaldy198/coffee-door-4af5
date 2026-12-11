@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/muhammadaldy198/coffee-door-4af5/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab)
 [![reward](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/muhammadaldy198/coffee-door-4af5/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab)
 
-Redo5 entry program for the Funniest One-Line Excuse for Being Late bounty on make.fun. Running it writes a single turnstile line to /output/entry.txt, and running the tests checks the one-line gate.
+Redo5 entry for the Funniest One-Line Excuse for Being Late bounty on make.fun. Running the program writes one turnstile line to /output/entry.txt; running the tests checks the one-line gate.
 
 ## Run it
 
